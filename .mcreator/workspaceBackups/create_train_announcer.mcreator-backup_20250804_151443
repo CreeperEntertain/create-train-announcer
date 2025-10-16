@@ -1,0 +1,144 @@
+{
+  "mod_elements": [
+    {
+      "name": "TrainAnnouncer",
+      "type": "block",
+      "sortid": 2,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "train_announcer",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/create_train_announcer/blockstates/train_announcer.json",
+          "src/main/resources/assets/create_train_announcer/models/block/train_announcer.json",
+          "src/main/resources/data/create_train_announcer/loot_tables/blocks/train_announcer.json",
+          "src/main/resources/assets/create_train_announcer/models/item/train_announcer.json",
+          "src/main/java/net/centertain/createtrainannouncer/block/TrainAnnouncerBlock.java"
+        ]
+      }
+    },
+    {
+      "name": "TrainAnnouncerTab",
+      "type": "tab",
+      "sortid": 1,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "train_announcer_tab",
+      "metadata": {
+        "files": []
+      }
+    },
+    {
+      "name": "TrainAnnouncerRedstoneOn",
+      "type": "procedure",
+      "sortid": 3,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "train_announcer_redstone_on",
+      "metadata": {
+        "files": [
+          "src/main/java/net/centertain/createtrainannouncer/procedures/TrainAnnouncerRedstoneOnProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ]
+      }
+    },
+    {
+      "name": "CTrainAnnouncer",
+      "type": "recipe",
+      "sortid": 4,
+      "compiles": true,
+      "locked_code": true,
+      "registry_name": "c_train_announcer",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/create_train_announcer/recipes/c_train_announcer.json"
+        ]
+      }
+    },
+    {
+      "name": "CreeperBooleanCreator",
+      "type": "procedure",
+      "sortid": 5,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "creeper_boolean_creator",
+      "metadata": {
+        "files": [
+          "src/main/java/net/centertain/createtrainannouncer/procedures/CreeperBooleanCreatorProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          },
+          {
+            "name": "sourceentity",
+            "type": "entity"
+          }
+        ]
+      }
+    }
+  ],
+  "variable_elements": [],
+  "sound_elements": [
+    {
+      "name": "block.train_announcer.announce",
+      "files": [
+        "train_announcement"
+      ],
+      "category": "block",
+      "subtitle": "Train announcement"
+    }
+  ],
+  "tag_elements": {
+    "BLOCKS:minecraft:mineable/pickaxe": [
+      "~CUSTOM:TrainAnnouncer"
+    ]
+  },
+  "language_map": {
+    "en_us": {
+      "item_group.create_train_announcer.train_announcer_tab": "Create: Train Announcer",
+      "subtitles.block.train_announcer.announce": "Train announcement",
+      "block.create_train_announcer.train_announcer": "Train Announcer"
+    }
+  },
+  "foldersRoot": {
+    "name": "~",
+    "children": []
+  },
+  "workspaceSettings": {
+    "modid": "create_train_announcer",
+    "modName": "Create: Train Announcer",
+    "version": "1.0.0",
+    "description": "A joke addon for Create that adds a funny train announcer block.",
+    "author": "CEntertain",
+    "websiteURL": "https://mcreator.net",
+    "license": "MIT License",
+    "serverSideOnly": false,
+    "requiredMods": [],
+    "dependencies": [],
+    "dependants": [],
+    "mcreatorDependencies": [],
+    "currentGenerator": "forge-1.20.1",
+    "credits": "Created using mod maker MCreator - https://mcreator.net/about",
+    "modElementsPackage": "net.centertain.createtrainannouncer"
+  },
+  "mcreatorVersion": 202400118518
+}

@@ -1,0 +1,8 @@
+{
+  "parent": "block/cube_all",
+  "textures": {
+    "all": "create_train_announcer:block/train_announcer",
+    "particle": "create_train_announcer:block/train_announcer"
+  },
+  "render_type": "solid"
+}

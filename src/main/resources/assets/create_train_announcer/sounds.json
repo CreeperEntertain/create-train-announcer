@@ -1,0 +1,11 @@
+{
+  "block.train_announcer.announce": {
+    "subtitle": "subtitles.block.train_announcer.announce",
+    "sounds": [
+      {
+        "name": "create_train_announcer:train_announcement",
+        "stream": false
+      }
+    ]
+  }
+}
